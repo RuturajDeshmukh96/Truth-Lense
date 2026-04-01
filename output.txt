@@ -1,0 +1,44 @@
+﻿
+--- Testing FAKE samples ---
+[DEBUG] Image: AI_Generated_002007.jpg | Raw: 0.0000 | Result: AI_Generated
+AI_Generated_002007.jpg: AI_Generated (100.00%)
+[DEBUG] Image: AI_Generated_002008.jpg | Raw: 0.0000 | Result: AI_Generated
+AI_Generated_002008.jpg: AI_Generated (100.00%)
+[DEBUG] Image: AI_Generated_002009.jpg | Raw: 0.0000 | Result: AI_Generated
+AI_Generated_002009.jpg: AI_Generated (100.00%)
+[DEBUG] Image: AI_Generated_002010.jpg | Raw: 0.0000 | Result: AI_Generated
+AI_Generated_002010.jpg: AI_Generated (100.00%)
+[DEBUG] Image: AI_Generated_002011.jpg | Raw: 0.0000 | Result: AI_Generated
+AI_Generated_002011.jpg: AI_Generated (100.00%)
+[DEBUG] Image: AI_Generated_002012.jpg | Raw: 0.0000 | Result: AI_Generated
+AI_Generated_002012.jpg: AI_Generated (100.00%)
+[DEBUG] Image: AI_Generated_002013.jpg | Raw: 0.0000 | Result: AI_Generated
+AI_Generated_002013.jpg: AI_Generated (100.00%)
+[DEBUG] Image: AI_Generated_002014.jpg | Raw: 0.0000 | Result: AI_Generated
+AI_Generated_002014.jpg: AI_Generated (100.00%)
+[DEBUG] Image: AI_Generated_002015.jpg | Raw: 0.0000 | Result: AI_Generated
+AI_Generated_002015.jpg: AI_Generated (100.00%)
+[DEBUG] Image: AI_Generated_002016.jpg | Raw: 0.0000 | Result: AI_Generated
+AI_Generated_002016.jpg: AI_Generated (100.00%)
+
+--- Testing REAL samples ---
+[DEBUG] Image: Real_002517.jpg | Raw: 0.9986 | Result: Real
+Real_002517.jpg: Real (99.86%)
+[DEBUG] Image: Real_002518.jpg | Raw: 0.9997 | Result: Real
+Real_002518.jpg: Real (99.97%)
+[DEBUG] Image: Real_002519.jpg | Raw: 0.9940 | Result: Real
+Real_002519.jpg: Real (99.40%)
+[DEBUG] Image: Real_002520.jpg | Raw: 0.0320 | Result: AI_Generated
+Real_002520.jpg: AI_Generated (96.80%)
+[DEBUG] Image: Real_002521.jpg | Raw: 0.9948 | Result: Real
+Real_002521.jpg: Real (99.48%)
+[DEBUG] Image: Real_002522.jpg | Raw: 0.3560 | Result: AI_Generated
+Real_002522.jpg: AI_Generated (64.40%)
+[DEBUG] Image: Real_002523.jpg | Raw: 0.9980 | Result: Real
+Real_002523.jpg: Real (99.80%)
+[DEBUG] Image: Real_002524.jpg | Raw: 1.0000 | Result: Real
+Real_002524.jpg: Real (100.00%)
+[DEBUG] Image: Real_002525.jpg | Raw: 0.7806 | Result: Real
+Real_002525.jpg: Real (78.06%)
+[DEBUG] Image: Real_002526.jpg | Raw: 0.9999 | Result: Real
+Real_002526.jpg: Real (99.99%)
